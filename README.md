@@ -212,7 +212,11 @@ I tested the main features using Postman and tested the chat using two different
 ---
 
 **Project:** Secure Connect and Communication Platform  
+
 **Subject:** Web Development III  
+
 **Assignment:** Lab 4  
+
 **Student:** Kinshuk Karol
+
 **University:** K.R. Mangalam University
